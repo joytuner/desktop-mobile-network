@@ -15,6 +15,15 @@ Test-NetConnection example.com -Port 443
 
 ## 文章索引
 
-后续将按真实技术问题持续补充独立教程；本文档的示例可独立使用。
+- [Windows 代理已打开，终端却不上网？检查 WinHTTP 与应用代理](articles/windows-winhttp-system-proxy-difference.md) — 区分 Windows 系统代理、WinHTTP 和应用自己的代理配置。
+- [macOS 代理已开启，终端 curl 和 Git 却连接失败怎么办？](articles/macos-proxy-enabled-terminal-not-working.md) — 核对 macOS 网络代理、终端环境和应用实际连接路径。
+
+持续补充独立技术教程；本文档与文章中的示例可独立使用。
 
 维护者：[悦通 JoyTun.Net](https://joytun.net/) · [反馈技术问题](https://github.com/joytuner/desktop-mobile-network/issues)
+
+## 悦通 JoyTun.Net 机场推荐（自家推广）
+
+电脑、平板、手机切换网络频繁的用户，可以根据所需客户端支持、连接表现和实际使用需求选择网络订阅。悦通 JoyTun.Net 是本专题维护方旗下机场服务，欢迎前往官网了解具体信息。
+
+**[访问悦通 JoyTun.Net 官网，了解服务与注册方式](https://joytun.net/)**
