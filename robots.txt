@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://joytuner.github.io/desktop-mobile-network/sitemap.xml

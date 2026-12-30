@@ -1,0 +1,12 @@
+title: "桌面与手机网络排错指南"
+description: "Windows、macOS、Android、iOS 的网络故障、Wi-Fi、VPN 与设备连接设置。"
+lang: zh-CN
+url: https://joytuner.github.io
+baseurl: /desktop-mobile-network
+theme: jekyll-theme-cayman
+show_downloads: false
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+exclude:
+  - README.md
