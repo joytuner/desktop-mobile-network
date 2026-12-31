@@ -15,6 +15,10 @@ Test-NetConnection example.com -Port 443
 
 ## 文章索引
 
+- [Android 锁屏后网络应用掉线？别忘了电池优化与待机](articles/android-screen-off-network-disconnect.md) — 用亮屏、锁屏和充电状态对照定位后台网络或应用行为。（技术）
+- [Windows 显示无 Internet，网页却能打开？先查联网状态探测](articles/windows-no-internet-icon-website-works.md) — 用 TCP 连通性与实际应用行为判断系统网络图标是否误报。（技术）
+- [手机、平板、电脑一起用，机场或 VPN 服务怎么选？](articles/choose-network-plan-multi-device.md) — 用设备兼容、并发规则、切网与后台稳定性评估多端网络服务。（分享推荐）
+
 - [Windows 代理已打开，终端却不上网？检查 WinHTTP 与应用代理](articles/windows-winhttp-system-proxy-difference.md) — 区分 Windows 系统代理、WinHTTP 和应用自己的代理配置。
 - [macOS 代理已开启，终端 curl 和 Git 却连接失败怎么办？](articles/macos-proxy-enabled-terminal-not-working.md) — 核对 macOS 网络代理、终端环境和应用实际连接路径。
 
