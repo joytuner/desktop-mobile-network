@@ -23,4 +23,4 @@ last_modified_at: 2027-01-01
 ## 参考与延伸
 
 - [官方文档或技术标准](https://support.apple.com/en-us/102509)
-- [出差手机联网怎么选：机场、公共 Wi-Fi、手机热点与漫游的分工](https://joytuner.github.io/desktop-mobile-network/articles/travel-network-choices-esim-wifi.html)
+- [出差手机联网怎么选：机场、公共 Wi-Fi、手机热点与漫游的分工](https://docs.joytun.net/desktop-mobile-network/articles/travel-network-choices-esim-wifi.html)

@@ -23,4 +23,4 @@ VPN 或代理可以在特定配置下改变通信路径，但不会替代目标�
 ## 参考与延伸
 
 - [技术文档、官方说明](https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know)
-- [出差手机联网怎么选：机场、公共 Wi-Fi、手机热点与漫游的分工](https://joytuner.github.io/desktop-mobile-network/articles/travel-network-choices-esim-wifi.html)
+- [出差手机联网怎么选：机场、公共 Wi-Fi、手机热点与漫游的分工](https://docs.joytun.net/desktop-mobile-network/articles/travel-network-choices-esim-wifi.html)

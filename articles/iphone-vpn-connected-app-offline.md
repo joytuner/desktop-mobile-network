@@ -25,4 +25,4 @@ last_modified_at: 2027-01-01
 ## 参考与延伸
 
 - [技术文档、官方说明](https://support.apple.com/en-us/102281)
-- [手机、平板、电脑一起用，机场或 VPN 服务怎么选？](https://joytuner.github.io/desktop-mobile-network/articles/choose-network-plan-multi-device.html)
+- [手机、平板、电脑一起用，机场或 VPN 服务怎么选？](https://docs.joytun.net/desktop-mobile-network/articles/choose-network-plan-multi-device.html)

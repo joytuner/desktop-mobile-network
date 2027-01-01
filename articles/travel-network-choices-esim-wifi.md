@@ -23,4 +23,4 @@ last_modified_at: 2027-01-01
 ## 参考与延伸
 
 - [官方文档或技术标准](https://support.apple.com/en-us/118227)
-- [Windows Wi-Fi 隔几分钟断开：生成 WLAN 报告找到断开时间](https://joytuner.github.io/desktop-mobile-network/articles/windows-wlanreport-wifi-drop.html)
+- [Windows Wi-Fi 隔几分钟断开：生成 WLAN 报告找到断开时间](https://docs.joytun.net/desktop-mobile-network/articles/windows-wlanreport-wifi-drop.html)

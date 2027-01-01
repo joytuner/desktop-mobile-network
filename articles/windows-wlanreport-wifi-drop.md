@@ -29,4 +29,4 @@ netsh wlan show wlanreport
 ## 参考与延伸
 
 - [官方文档或技术标准](https://support.microsoft.com/en-us/windows/experience/connectivity-networking/analyze-the-wireless-network-report)
-- [iPhone 连 Wi-Fi 后路由器一直显示新设备？了解私有 Wi-Fi 地址](https://joytuner.github.io/desktop-mobile-network/articles/iphone-private-wifi-address-router.html)
+- [iPhone 连 Wi-Fi 后路由器一直显示新设备？了解私有 Wi-Fi 地址](https://docs.joytun.net/desktop-mobile-network/articles/iphone-private-wifi-address-router.html)
