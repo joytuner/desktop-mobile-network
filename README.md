@@ -15,6 +15,10 @@ Test-NetConnection example.com -Port 443
 
 ## 文章索引
 
+- [Windows Wi-Fi 隔几分钟断开：生成 WLAN 报告找到断开时间](articles/windows-wlanreport-wifi-drop.md) — 用 Windows 自带 wlanreport 将断网记录与设备或网络事件对应。（技术）
+- [iPhone 连 Wi-Fi 后路由器一直显示新设备？了解私有 Wi-Fi 地址](articles/iphone-private-wifi-address-router.md) — 区分网络隐私功能、设备识别与路由器授权规则。（技术）
+- [出差手机联网怎么选：机场、公共 Wi-Fi、手机热点与漫游的分工](articles/travel-network-choices-esim-wifi.md) — 根据底层连接、流量预算和工作账号安全分别选方案。（分享推荐）
+
 - [Android 锁屏后网络应用掉线？别忘了电池优化与待机](articles/android-screen-off-network-disconnect.md) — 用亮屏、锁屏和充电状态对照定位后台网络或应用行为。（技术）
 - [Windows 显示无 Internet，网页却能打开？先查联网状态探测](articles/windows-no-internet-icon-website-works.md) — 用 TCP 连通性与实际应用行为判断系统网络图标是否误报。（技术）
 - [手机、平板、电脑一起用，机场或 VPN 服务怎么选？](articles/choose-network-plan-multi-device.md) — 用设备兼容、并发规则、切网与后台稳定性评估多端网络服务。（分享推荐）
