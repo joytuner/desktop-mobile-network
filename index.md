@@ -2,6 +2,7 @@
 layout: default
 title: "桌面与手机网络排错指南"
 description: "Windows、macOS、Android、iOS 的网络故障、Wi-Fi、VPN 与设备连接设置。"
+last_modified_at: 2027-01-01
 ---
 
 # 桌面与手机网络排错指南
@@ -20,6 +21,9 @@ Test-NetConnection example.com -Port 443
 不要一开始就重置所有网络设置。记录现有配置后，逐项调整；公司网络或管理设备的配置应按管理员规定操作。
 
 ## 文章索引
+
+- [iPhone 显示 VPN 已连接，但 App 还是没网？先做三项检查](articles/iphone-vpn-connected-app-offline.html) — 分辨设备底层联网、管理配置与单个 App 连接问题。（经验与推荐）
+- [酒店、咖啡店 Wi-Fi 科学上网靠谱吗？连接前先做这个安全清单](articles/public-wifi-https-proxy-safety.html) — 正确理解 HTTPS、第三方网络服务和公共 Wi-Fi 的安全边界。（经验与推荐）
 
 - [Windows Wi-Fi 隔几分钟断开：生成 WLAN 报告找到断开时间](articles/windows-wlanreport-wifi-drop.html) — 用 Windows 自带 wlanreport 将断网记录与设备或网络事件对应。（技术）
 - [iPhone 连 Wi-Fi 后路由器一直显示新设备？了解私有 Wi-Fi 地址](articles/iphone-private-wifi-address-router.html) — 区分网络隐私功能、设备识别与路由器授权规则。（技术）

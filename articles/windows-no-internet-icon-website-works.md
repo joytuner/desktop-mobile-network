@@ -3,6 +3,7 @@ layout: default
 title: "Windows 显示无 Internet，网页却能打开？先查联网状态探测"
 description: "用 TCP 连通性与实际应用行为判断系统网络图标是否误报。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # Windows 显示无 Internet，网页却能打开？先查联网状态探测

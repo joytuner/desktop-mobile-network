@@ -3,6 +3,7 @@ layout: default
 title: "Android 锁屏后网络应用掉线？别忘了电池优化与待机"
 description: "用亮屏、锁屏和充电状态对照定位后台网络或应用行为。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # Android 锁屏后网络应用掉线？别忘了电池优化与待机

@@ -3,6 +3,7 @@ layout: default
 title: "macOS 代理已开启，终端 curl 和 Git 却连接失败怎么办？"
 description: "核对 macOS 网络代理、终端环境和应用实际连接路径。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # macOS 代理已开启，终端 curl 和 Git 却连接失败怎么办？

@@ -3,6 +3,7 @@ layout: default
 title: "iPhone 连 Wi-Fi 后路由器一直显示新设备？了解私有 Wi-Fi 地址"
 description: "区分网络隐私功能、设备识别与路由器授权规则。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # iPhone 连 Wi-Fi 后路由器一直显示新设备？了解私有 Wi-Fi 地址

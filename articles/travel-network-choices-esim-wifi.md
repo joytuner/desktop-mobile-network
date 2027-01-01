@@ -3,6 +3,7 @@ layout: default
 title: "出差手机联网怎么选：机场、公共 Wi-Fi、手机热点与漫游的分工"
 description: "根据底层连接、流量预算和工作账号安全分别选方案。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # 出差手机联网怎么选：机场、公共 Wi-Fi、手机热点与漫游的分工

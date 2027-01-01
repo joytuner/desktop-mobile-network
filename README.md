@@ -15,6 +15,9 @@ Test-NetConnection example.com -Port 443
 
 ## 文章索引
 
+- [iPhone 显示 VPN 已连接，但 App 还是没网？先做三项检查](articles/iphone-vpn-connected-app-offline.md) — 分辨设备底层联网、管理配置与单个 App 连接问题。（经验与推荐）
+- [酒店、咖啡店 Wi-Fi 科学上网靠谱吗？连接前先做这个安全清单](articles/public-wifi-https-proxy-safety.md) — 正确理解 HTTPS、第三方网络服务和公共 Wi-Fi 的安全边界。（经验与推荐）
+
 - [Windows Wi-Fi 隔几分钟断开：生成 WLAN 报告找到断开时间](articles/windows-wlanreport-wifi-drop.md) — 用 Windows 自带 wlanreport 将断网记录与设备或网络事件对应。（技术）
 - [iPhone 连 Wi-Fi 后路由器一直显示新设备？了解私有 Wi-Fi 地址](articles/iphone-private-wifi-address-router.md) — 区分网络隐私功能、设备识别与路由器授权规则。（技术）
 - [出差手机联网怎么选：机场、公共 Wi-Fi、手机热点与漫游的分工](articles/travel-network-choices-esim-wifi.md) — 根据底层连接、流量预算和工作账号安全分别选方案。（分享推荐）

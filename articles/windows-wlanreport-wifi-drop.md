@@ -3,6 +3,7 @@ layout: default
 title: "Windows Wi-Fi 隔几分钟断开：生成 WLAN 报告找到断开时间"
 description: "用 Windows 自带 wlanreport 将断网记录与设备或网络事件对应。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # Windows Wi-Fi 隔几分钟断开：生成 WLAN 报告找到断开时间

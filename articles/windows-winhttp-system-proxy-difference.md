@@ -3,6 +3,7 @@ layout: default
 title: "Windows 代理已打开，终端却不上网？检查 WinHTTP 与应用代理"
 description: "区分 Windows 系统代理、WinHTTP 和应用自己的代理配置。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # Windows 代理已打开，终端却不上网？检查 WinHTTP 与应用代理
