@@ -15,6 +15,12 @@ Test-NetConnection example.com -Port 443
 
 ## 文章索引
 
+- [Mac 从 iPhone USB 切到 Wi-Fi 热点后 Clash TUN 断网？](articles/mac-clash-tun-iphone-hotspot-switch.md) — 针对 Clash Verge Rev 2.6.0 热点切换问题检查默认路由、DNS 和连接恢复。（技术）
+- [WSL2 连不上 Windows 的 localhost 代理？先确认 NAT 和 mirrored](articles/wsl2-windows-localhost-proxy-nat.md) — 解释 Windows 与 WSL2 的 localhost 边界，检查监听端口和 WSL 网络模式。（技术）
+- [经常用手机热点办公，机场或 VPN 怎么选？](articles/mobile-hotspot-work-network-checklist.md) — 按流量、上行、切换恢复、设备休眠及实际任务验证移动办公网络。（分享推荐）
+- [Android 手机显示 VPN 用了很多流量？系统用量未必等于机场账单](articles/android-data-usage-proxy-double-count.md) — 核对 Android 的应用用量、热点用量和订阅统计，避免把计费口径混在一起。（经验与推荐）
+- [Wi-Fi 切到 5G 后网络应用要重新登录？会话恢复与网络切换的区别](articles/mobile-network-switch-session-reconnect.md) — 解释连接地址变化后长连接恢复、账号认证和应用断线的不同。（经验与推荐）
+
 - [iPhone 显示 VPN 已连接，但 App 还是没网？先做三项检查](articles/iphone-vpn-connected-app-offline.md) — 分辨设备底层联网、管理配置与单个 App 连接问题。（经验与推荐）
 - [酒店、咖啡店 Wi-Fi 科学上网靠谱吗？连接前先做这个安全清单](articles/public-wifi-https-proxy-safety.md) — 正确理解 HTTPS、第三方网络服务和公共 Wi-Fi 的安全边界。（经验与推荐）
 
